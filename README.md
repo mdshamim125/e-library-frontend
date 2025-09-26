@@ -1,13 +1,9 @@
----
 
-````markdown
-# 📚 E-Library
+## 📚 E-Library
 
 ## 📌 Project Overview
-The **E-Library** is a digital platform that allows users to browse, search, and borrow books online while providing admins with tools to manage the collection and users.  
+The **E-Library** is a digital platform that allows users to browse, search, and borrow books online while providing admins with tools to manage the collection and users.
 It is built with a secure authentication system, RESTful API design, and role-based access control, ensuring a modern and scalable library management solution.
-
----
 
 ## 🚀 Features
 
